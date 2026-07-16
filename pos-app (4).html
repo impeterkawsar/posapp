@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>স্বাস্থ্য সাথী POS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.24.7/babel.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  :root {
+    --ink: #16233F; --paper: #F2F6FC; --panel: #FFFFFF; --line: #CBDBF0;
+    --honey: #2E6FDB; --honey-dark: #1E4FA0; --leaf: #4B6650; --clay: #A6432B;
+    --muted: #5B7290;
+    --shadow-sm: 0 1px 2px rgba(22,35,63,0.06), 0 1px 1px rgba(22,35,63,0.04);
+    --shadow-md: 0 4px 14px rgba(22,35,63,0.10), 0 1px 3px rgba(22,35,63,0.06);
+    --shadow-lg: 0 12px 32px rgba(22,35,63,0.16), 0 2px 6px rgba(22,35,63,0.08);
+    --radius: 10px;
+  }
+  body { margin: 0; font-family: 'Inter', sans-serif; background: var(--paper); background-image: radial-gradient(circle at 1px 1px, rgba(22,35,63,0.035) 1px, transparent 0); background-size: 22px 22px; color: var(--ink); -webkit-font-smoothing: antialiased; }
+  .font-serif { font-family: 'Bitter', serif; letter-spacing: -0.01em; }
+  .font-mono { font-family: 'IBM Plex Mono', monospace; }
+  button { cursor: pointer; font-family: inherit; transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .1s ease, box-shadow .15s ease; }
+  button:active { transform: scale(0.97); }
+  input, select, textarea { font-family: inherit; transition: border-color .15s ease, box-shadow .15s ease; }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-thumb { background: #B9CDE8; border-radius: 3px; }
+  ::selection { background: rgba(46,111,219,0.25); }
+
+  .app { height: 100vh; display: flex; }
+  .sidebar { width: 224px; flex-shrink: 0; background: linear-gradient(180deg, #0F1C33, #0A1526); color: var(--paper); display: flex; flex-direction: column; box-shadow: var(--shadow-lg); z-index: 5; }
+  .sidebar-header { padding: 26px 20px 20px; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .logo-btn { background: none; border: none; padding: 0; cursor: pointer; display: block; border-radius: 8px; }
+  .logo-btn:hover { filter: brightness(1.1); }
+  .logo-btn:active { transform: scale(0.96); }
+  .logo-img { width: 92px; height: auto; display: block; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.3)); }
+  .sidebar-sub { font-size: 10.5px; color: #8098B8; margin-top: 10px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .nav { flex: 1; padding: 14px 10px; display: flex; flex-direction: column; gap: 2px; }
+  .nav-btn { width: 100%; display: flex; align-items: center; gap: 12px; padding: 11px 14px; font-size: 13.5px; font-weight: 500; background: none; border: none; color: #9AAEC7; border-radius: 8px; text-align: left; position: relative; }
+  .nav-btn.active { background: rgba(46,111,219,0.15); color: #9CC3FF; }
+  .nav-btn.active svg { color: #2E6FDB; }
+  .nav-btn:hover:not(.active) { background: rgba(255,255,255,0.12); color: #D7E6FB; transform: translateX(2px); }
+  .lowstock-box { margin: 12px; padding: 13px; border-radius: var(--radius); background: rgba(166,67,43,0.18); border: 1px solid rgba(166,67,43,0.35); }
+  .lowstock-title { display: flex; align-items: center; gap: 6px; color: #E0A15A; font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+  .lowstock-item { font-size: 12px; color: #B8C8DE; padding: 2px 0; }
+
+  .main { flex: 1; overflow-y: auto; }
+  .content { padding: 28px; width: 100%; }
+
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+  .btn-primary { background: linear-gradient(180deg, #4C8DF0, var(--honey)); color: white; border: none; border-radius: 8px; padding: 10px 18px; font-size: 14px; font-weight: 600; box-shadow: 0 2px 8px rgba(46,111,219,0.35); }
+  .btn-primary:hover:not(:disabled) { box-shadow: 0 6px 20px rgba(46,111,219,0.55); transform: translateY(-2px) scale(1.02); filter: brightness(1.08); }
+  .btn-primary:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
+  .input { width: 100%; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line); font-size: 14px; background: var(--panel); color: var(--ink); }
+  .input::placeholder { color: #90A2BE; }
+  .input:hover:not(:focus) { border-color: #9FB8D9; }
+  .input:focus { outline: none; border-color: var(--honey); box-shadow: 0 0 0 3px rgba(46,111,219,0.15); }
+
+  .sales-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; align-items: start; }
+  .search-row { display: flex; gap: 10px; margin-bottom: 18px; }
+  .search-wrap { flex: 1; position: relative; }
+  .search-wrap svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  .search-wrap input { padding-left: 36px; }
+  .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .product-card { text-align: left; padding: 14px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); box-shadow: var(--shadow-sm); position: relative; overflow: hidden; }
+  .product-card:hover:not(:disabled) { border-color: var(--honey); box-shadow: var(--shadow-lg); transform: translateY(-4px) scale(1.015); background: #F5F9FF; }
+  .product-card:disabled { opacity: 0.42; cursor: not-allowed; }
+  .product-cat { display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--honey-dark); background: rgba(46,111,219,0.12); padding: 2px 8px; border-radius: 20px; margin-bottom: 7px; }
+  .product-name { font-size: 14px; font-weight: 600; line-height: 1.3; }
+  .product-price { font-size: 12.5px; color: var(--honey); margin-top: 5px; font-weight: 500; }
+  .product-stock { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+  .product-stock.low { color: var(--clay); font-weight: 500; }
+
+  .ticket { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-md); overflow: hidden; }
+  .ticket::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: repeating-linear-gradient(90deg, var(--honey) 0 10px, transparent 10px 18px); opacity: 0.6; }
+  .ticket-head { padding: 18px 18px 14px; border-bottom: 1px dashed #B9CDE8; position: relative; }
+  .ticket-title { font-size: 17px; }
+  .ticket-date { font-size: 11px; color: var(--muted); margin-top: 5px; }
+  .ticket-cust { font-size: 11px; color: var(--leaf); margin-top: 3px; }
+  .ticket-body { max-height: 260px; overflow-y: auto; }
+  .ticket-empty { padding: 36px 20px; text-align: center; font-size: 13px; color: var(--muted); display: flex; flex-direction: column; align-items: center; }
+  .ticket-empty svg { opacity: 0.35; margin-bottom: 10px; }
+  .ticket-row { display: flex; align-items: center; gap: 8px; padding: 10px 18px; border-bottom: 1px solid #DCE6F5; }
+  .ticket-row:last-child { border-bottom: none; }
+  .ticket-row-name { flex: 1; min-width: 0; font-size: 13.5px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ticket-row-unit { font-size: 11px; color: var(--muted); font-weight: 400; }
+  .qty-btn { width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; border-radius: 6px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); }
+  .qty-btn:hover { background: var(--honey); border-color: var(--honey); color: white; transform: scale(1.12); box-shadow: 0 2px 8px rgba(46,111,219,0.4); }
+  .qty-val { width: 26px; text-align: center; font-size: 13.5px; font-weight: 600; }
+  .row-total { width: 78px; text-align: right; font-size: 13.5px; font-weight: 500; }
+  .remove-btn { background: none; border: none; color: var(--clay); opacity: 0.6; padding: 4px; border-radius: 6px; }
+  .remove-btn:hover { opacity: 1; background: rgba(166,67,43,0.18); transform: scale(1.15); }
+  .ticket-foot { padding: 16px 18px; border-top: 1px dashed #B9CDE8; background: rgba(46,111,219,0.04); }
+  .ticket-line { display: flex; justify-content: space-between; font-size: 14px; padding: 2px 0; }
+  .ticket-line.due { color: var(--clay); font-weight: 600; }
+  .ticket-line:last-child { font-weight: 700; font-size: 15.5px; padding-top: 6px; }
+
+  .stamp { display: inline-block; padding: 5px 14px; border-radius: 3px; font-size: 12px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; transform: rotate(-8deg); border: 2.5px solid; }
+
+  .sale-controls { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .pay-row { display: flex; gap: 8px; }
+  .pay-btn { flex: 1; padding: 10px; border-radius: 8px; font-size: 13.5px; font-weight: 500; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+  .pay-btn:hover:not(:disabled):not(.active-full):not(.active-due) { border-color: var(--honey); background: rgba(46,111,219,0.1); transform: translateY(-1px); }
+  .pay-btn.active-full { background: var(--leaf); color: white; border-color: var(--leaf); box-shadow: var(--shadow-sm); }
+  .pay-btn.active-due { background: var(--clay); color: white; border-color: var(--clay); box-shadow: var(--shadow-sm); }
+  .pay-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .complete-btn { width: 100%; padding: 13px; border-radius: 10px; background: linear-gradient(180deg, #4C8DF0, var(--honey)); color: white; border: none; font-weight: 700; font-size: 14.5px; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 14px rgba(46,111,219,0.4); }
+  .complete-btn:hover:not(:disabled) { box-shadow: 0 8px 22px rgba(46,111,219,0.6); transform: translateY(-2px) scale(1.015); filter: brightness(1.08); }
+  .complete-btn:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
+
+  .page-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .page-title { font-size: 25px; }
+  table { width: 100%; font-size: 13.5px; border-collapse: collapse; }
+  thead tr { background: rgba(46,111,219,0.08); text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--honey-dark); font-weight: 700; }
+  th, td { padding: 12px 16px; }
+  th:first-child, td:first-child { padding-left: 18px; }
+  tbody tr { border-top: 1px solid #DCE6F5; }
+  tbody tr { transition: background-color .12s ease; }
+  tbody tr:hover { background: rgba(46,111,219,0.12); }
+  .due-red { color: var(--clay); font-weight: 600; }
+  .due-green { color: var(--leaf); font-weight: 600; }
+  .icon-btn { background: none; border: none; color: var(--muted); padding: 5px; border-radius: 6px; }
+  .icon-btn:hover { color: var(--ink); background: rgba(22,35,63,0.12); transform: scale(1.12); }
+  .icon-btn.danger:hover { color: var(--clay); background: rgba(166,67,43,0.16); }
+  .link-btn { font-size: 11.5px; padding: 5px 10px; border-radius: 20px; border: 1px solid var(--leaf); color: var(--leaf); background: none; margin-right: 8px; font-weight: 500; }
+  .link-btn:hover { background: var(--leaf); color: white; box-shadow: 0 2px 8px rgba(75,102,80,0.4); transform: translateY(-1px); }
+
+  .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+  .stat-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow-sm); transition: box-shadow .2s ease, transform .2s ease; }
+  .stat-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); border-color: var(--honey); }
+  .stat-icon { width: 32px; height: 32px; border-radius: 9px; display: flex; align-items: center; justify-content: center; }
+  .stat-value { font-size: 21px; margin-top: 10px; font-weight: 600; }
+  .stat-label { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+  .chart-box { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+  .chart-title { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+  .bars { display: flex; align-items: flex-end; gap: 6px; height: 180px; }
+  .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .bar { width: 100%; background: linear-gradient(180deg, #5B9BF0, var(--honey)); border-radius: 4px 4px 0 0; min-height: 2px; transition: opacity .15s ease; }
+  .bar:hover { opacity: 1; filter: brightness(1.15); transform: scaleX(1.06); }
+  .bar-label { font-size: 10px; color: var(--muted); margin-top: 7px; white-space: nowrap; }
+
+  .top-product-row { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid #DCE6F5; font-size: 13.5px; }
+  .top-product-row:last-child { border-bottom: none; }
+
+  .modal-overlay { position: fixed; inset: 0; background: rgba(10,21,38,0.5); backdrop-filter: blur(2px); display: flex; align-items: center; justify-content: center; z-index: 50; animation: fadeIn .15s ease; }
+  .modal-box { background: var(--panel); border-radius: 14px; width: 384px; max-width: 92vw; padding: 22px; border: 1px solid var(--line); box-shadow: var(--shadow-lg); animation: popIn .18s cubic-bezier(.2,.8,.3,1.2); }
+  .modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .modal-title { font-size: 18px; }
+  .modal-form { display: flex; flex-direction: column; gap: 12px; }
+  .form-row { display: flex; gap: 8px; }
+  .receipt-wrap { width: 320px; max-width: 90vw; animation: popIn .18s cubic-bezier(.2,.8,.3,1.2); }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes popIn { from { opacity: 0; transform: scale(0.94) translateY(6px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+
+  .sync-section { margin-bottom: 20px; }
+  .sync-section-title { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+  .sync-section-desc { font-size: 13px; color: var(--muted); margin-bottom: 12px; line-height: 1.5; }
+  .status-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+  .status-dot.ok { background: var(--leaf); box-shadow: 0 0 0 3px rgba(75,102,80,0.15); }
+  .status-dot.err { background: var(--clay); box-shadow: 0 0 0 3px rgba(166,67,43,0.15); }
+  .status-dot.idle { background: var(--muted); }
+  .code-box { display: flex; gap: 8px; align-items: center; }
+  .code-text { flex: 1; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); font-size: 12px; word-break: break-all; }
+  .btn-secondary { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 9px 15px; font-size: 13px; font-weight: 500; white-space: nowrap; }
+  .btn-secondary:hover { border-color: var(--honey); background: rgba(46,111,219,0.12); transform: translateY(-1px); box-shadow: var(--shadow-sm); }
+  textarea.input { resize: vertical; min-height: 80px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; }
+
+  .mobile-topbar { display: none; }
+
+  @media print {
+    body * { visibility: hidden; }
+    #printable-receipt, #printable-receipt * { visibility: visible; }
+    #printable-receipt { position: fixed; top: 0; left: 0; width: 100%; }
+    .modal-overlay { position: static; background: none; }
+  }
+
+  @media (max-width: 720px) {
+    .app { flex-direction: column; }
+    .content { padding: 18px 16px 88px; }
+    .sales-grid { grid-template-columns: 1fr; gap: 18px; }
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+    .stat-grid { grid-template-columns: repeat(2, 1fr); }
+    .sidebar { width: 100%; order: 2; flex-direction: row; box-shadow: 0 -4px 14px rgba(22,35,63,0.15); position: fixed; bottom: 0; left: 0; right: 0; }
+    .sidebar-header, .lowstock-box { display: none; }
+    .mobile-topbar { display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: linear-gradient(180deg, #0F1C33, #0A1526); order: 0; position: sticky; top: 0; z-index: 4; box-shadow: var(--shadow-sm); }
+    .mobile-topbar .logo-img { width: 34px; }
+    .mobile-topbar-title { color: #9CC3FF; font-size: 15px; }
+    .nav { display: flex; flex-direction: row; padding: 6px 6px; gap: 2px; }
+    .nav-btn { flex: 1; flex-direction: column; gap: 3px; padding: 8px 0; border-radius: 8px; font-size: 10.5px; }
+    .nav-btn.active { background: rgba(46,111,219,0.15); }
+    .main { order: 1; padding-bottom: 0; }
+  }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" data-presets="react">
+const { useState, useEffect, useMemo } = React;
+
+const CUR = "\u09F3";
+const LOGO_DATA_URI = "data:image/png;base64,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";
+const uid = () => Math.random().toString(36).slice(2, 10);
+const fmt = (n) => (Math.round(n * 100) / 100).toLocaleString("en-BD");
+const todayStr = () => new Date().toISOString().slice(0, 10);
+const STORAGE_KEY = "shastho-sathi-pos-v1";
+const SYNC_ID_KEY = "shastho-sathi-sync-id";
+const JSONBLOB_BASE = "https://jsonblob.com/api/jsonBlob";
+
+async function jsonblobCreate(data) {
+  const res = await fetch(JSONBLOB_BASE, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data),
+  });
+  if (!res.ok) throw new Error("create failed");
+  const loc = res.headers.get("Location") || res.headers.get("location");
+  if (!loc) throw new Error("no id returned");
+  return loc.split("/").pop();
+}
+async function jsonblobGet(id) {
+  const res = await fetch(`${JSONBLOB_BASE}/${id}`);
+  if (!res.ok) throw new Error("fetch failed");
+  return res.json();
+}
+async function jsonblobPut(id, data) {
+  const res = await fetch(`${JSONBLOB_BASE}/${id}`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data),
+  });
+  if (!res.ok) throw new Error("update failed");
+}
+
+const seedProducts = [
+  { id: uid(), name: "Barley Flour X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Barley Flour V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Hulled Barley", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Grain", lowAt: 5 },
+  { id: uid(), name: "Mixed Flour X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Mixed Flour V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Chana Flour X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Chana Flour V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Chia Seed X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Moringa Powder X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Spice", lowAt: 5 },
+  { id: uid(), name: "Ghee V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Ghee", lowAt: 5 },
+  { id: uid(), name: "Mustard Oil X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Oil", lowAt: 5 },
+  { id: uid(), name: "Mustard Oil L", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Oil", lowAt: 5 },
+  { id: uid(), name: "Seasame X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Seasame V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Seasame S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Flaxseed X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Flaxseed V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Flaxseed S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Nutural Honey X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "Nutural Honey V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "Barley Ata X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Barley Ata V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Danadar Gur", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Gur", lowAt: 5 },
+  { id: uid(), name: "Jhola Gur", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Gur", lowAt: 5 },
+  { id: uid(), name: "Akher Gur Wet", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Gur", lowAt: 5 },
+  { id: uid(), name: "M Honey X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "M Honey V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "L Honey X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "L Honey V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "Corn Flour", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Foxtail Millet X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Grain", lowAt: 5 },
+  { id: uid(), name: "Chili Powder", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Spice", lowAt: 5 },
+  { id: uid(), name: "Turmeric Powder", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Spice", lowAt: 5 },
+  { id: uid(), name: "Foxtail Millet V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Grain", lowAt: 5 },
+  { id: uid(), name: "Patali Gur", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Gur", lowAt: 5 },
+  { id: uid(), name: "Small Bee Honey V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "Kumra Bori X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Snacks", lowAt: 5 },
+  { id: uid(), name: "Kumra Bori V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Snacks", lowAt: 5 },
+  { id: uid(), name: "Kumra Bori S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Snacks", lowAt: 5 },
+  { id: uid(), name: "Chia Seed V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Chia Seed S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "White Seasame X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "White Seasame V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "White Seasame S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Nut Grist", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Nuts", lowAt: 5 },
+  { id: uid(), name: "Wheat Atta", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Pumkin Seed X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Pumkin Seed V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Pumkin Seed S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Sunflower Seed X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Sunflower Seed V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Sunflower Seed S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Seeds", lowAt: 5 },
+  { id: uid(), name: "Black Cumin Honey X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "Black Cumin Honey V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "Walnuts X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Nuts", lowAt: 5 },
+  { id: uid(), name: "Walnuts V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Nuts", lowAt: 5 },
+  { id: uid(), name: "Walnuts S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Nuts", lowAt: 5 },
+  { id: uid(), name: "Ghee S", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Ghee", lowAt: 5 },
+  { id: uid(), name: "Ghee X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Ghee", lowAt: 5 },
+  { id: uid(), name: "Wheat Chatu X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Wheat Chatu V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Corn Chatu X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Corn Chatu V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Flour", lowAt: 5 },
+  { id: uid(), name: "Akher Gur Dry", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Gur", lowAt: 5 },
+  { id: uid(), name: "mixed Flower Honey X", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+  { id: uid(), name: "mixed Flower Honey V", unit: "kg", price: 0, costPrice: 0, stock: 0, category: "Honey", lowAt: 5 },
+];
+const EXPENSE_CATEGORIES = ["Ad Cost", "Packaging", "Transport/Delivery", "Rent", "Utilities", "Other"];
+
+function loadStore() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) { const d = JSON.parse(raw); return { products: d.products, sales: d.sales, customers: d.customers, expenses: d.expenses || [] }; }
+  } catch (e) {}
+  return { products: seedProducts, sales: [], customers: [], expenses: [] };
+}
+function saveStore(data) {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); } catch (e) {}
+}
+
+// --- Minimal inline icon set ---
+const Icon = ({ path, size = 16, ...props }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+    {path}
+  </svg>
+);
+const CartIcon = (p) => <Icon {...p} path={<><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></>} />;
+const PackageIcon = (p) => <Icon {...p} path={<><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></>} />;
+const UsersIcon = (p) => <Icon {...p} path={<><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></>} />;
+const ChartIcon = (p) => <Icon {...p} path={<><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></>} />;
+const PlusIcon = (p) => <Icon {...p} path={<><path d="M5 12h14M12 5v14"/></>} />;
+const MinusIcon = (p) => <Icon {...p} path={<path d="M5 12h14"/>} />;
+const TrashIcon = (p) => <Icon {...p} path={<><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6h14Z"/></>} />;
+const SearchIcon = (p) => <Icon {...p} path={<><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></>} />;
+const XIcon = (p) => <Icon {...p} path={<path d="M18 6 6 18M6 6l12 12"/>} />;
+const CheckIcon = (p) => <Icon {...p} path={<path d="M20 6 9 17l-5-5"/>} />;
+const AlertIcon = (p) => <Icon {...p} path={<><path d="m21.73 18-8-14a2 2 0 0 0-3.46 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4M12 17h.01"/></>} />;
+const TrendIcon = (p) => <Icon {...p} path={<><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></>} />;
+const ReceiptIcon = (p) => <Icon {...p} path={<><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></>} />;
+const WalletIcon = (p) => <Icon {...p} path={<><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></>} />;
+const EditIcon = (p) => <Icon {...p} path={<><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></>} />;
+const SyncIcon = (p) => <Icon {...p} path={<><path d="M21 12a9 9 0 0 1-9 9c-2.52 0-4.93-1-6.74-2.74L3 16"/><path d="M3 12a9 9 0 0 1 9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M3 16v5h5M21 8V3h-5"/></>} />;
+const CopyIcon = (p) => <Icon {...p} path={<><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></>} />;
+const HomeIcon = (p) => <Icon {...p} path={<><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></>} />;
+
+function StampBadge({ status }) {
+  const paid = status === "PAID";
+  return (
+    <div className="stamp" style={{ borderColor: paid ? "#4B6650" : "#A6432B", color: paid ? "#4B6650" : "#A6432B" }}>
+      {status}
+    </div>
+  );
+}
+
+function Ticket({ cart, products, subtotal, discountAmount, total, paidAmount, customerName, customerPhone, customerAddress, invoiceNo, onQty, onRemove }) {
+  return (
+    <div className="ticket">
+      <div className="ticket-head">
+        <div className="font-serif ticket-title">Sales Ticket</div>
+        {invoiceNo && <div className="font-mono ticket-date" style={{ color: "#2E6FDB" }}>{invoiceNo}</div>}
+        <div className="font-mono ticket-date">
+          {new Date().toLocaleString("en-GB", { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" })}
+        </div>
+        {customerName && <div className="font-mono ticket-cust">Customer: {customerName}</div>}
+        {customerPhone && <div className="font-mono ticket-cust">Phone: {customerPhone}</div>}
+        {customerAddress && <div className="font-mono ticket-cust">Address: {customerAddress}</div>}
+      </div>
+      <div className="ticket-body">
+        {cart.length === 0 && (
+          <div className="ticket-empty font-mono">
+            <CartIcon size={28} />
+            <div>Cart is empty — tap a product to add</div>
+          </div>
+        )}
+        {cart.map((item) => {
+          const p = products.find((x) => x.id === item.productId);
+          if (!p) return null;
+          return (
+            <div key={item.productId} className="ticket-row">
+              <div className="ticket-row-name">
+                {p.name}
+                <div className="font-mono ticket-row-unit">{CUR}{fmt(p.price)} / {p.unit}</div>
+              </div>
+              <button className="qty-btn" onClick={() => onQty(item.productId, item.qty - 1)}><MinusIcon size={12} /></button>
+              <span className="font-mono qty-val">{item.qty}</span>
+              <button className="qty-btn" onClick={() => onQty(item.productId, item.qty + 1)}><PlusIcon size={12} /></button>
+              <span className="font-mono row-total">{CUR}{fmt(p.price * item.qty)}</span>
+              <button className="remove-btn" onClick={() => onRemove(item.productId)}><TrashIcon size={14} /></button>
+            </div>
+          );
+        })}
+      </div>
+      <div className="ticket-foot">
+        {discountAmount > 0 && (
+          <>
+            <div className="font-mono ticket-line"><span>Subtotal</span><span>{CUR}{fmt(subtotal)}</span></div>
+            <div className="font-mono ticket-line" style={{ color: "#4B6650" }}><span>Discount</span><span>−{CUR}{fmt(discountAmount)}</span></div>
+          </>
+        )}
+        <div className="font-mono ticket-line"><span>Total</span><span>{CUR}{fmt(total)}</span></div>
+        {paidAmount !== null && paidAmount < total && (
+          <div className="font-mono ticket-line due"><span>Due</span><span>{CUR}{fmt(total - paidAmount)}</span></div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function BarChart({ data }) {
+  const max = Math.max(1, ...data.map((d) => d.revenue));
+  return (
+    <div className="bars">
+      {data.map((d) => (
+        <div key={d.day} className="bar-col">
+          <div className="bar" style={{ height: `${(d.revenue / max) * 100}%` }} title={`${CUR}${fmt(d.revenue)}`}></div>
+          <div className="bar-label font-mono">{d.day}</div>
+        </div>
+      ))}
+      {data.length === 0 && <div style={{ fontSize: 13, color: "#5B7290" }}>No sales yet.</div>}
+    </div>
+  );
+}
+
+function Modal({ title, onClose, children }) {
+  return (
+    <div className="modal-overlay" onClick={onClose}>
+      <div className="modal-box" onClick={(e) => e.stopPropagation()}>
+        <div className="modal-head">
+          <div className="font-serif modal-title">{title}</div>
+          <button className="icon-btn" onClick={onClose}><XIcon size={16} /></button>
+        </div>
+        {children}
+      </div>
+    </div>
+  );
+}
+
+function ProductModal({ product, onSave, onClose }) {
+  const [form, setForm] = useState({
+    id: product.id || null, name: product.name || "", category: product.category || "",
+    unit: product.unit || "kg", price: product.price || "", costPrice: product.costPrice || "", stock: product.stock || "", lowAt: product.lowAt || 5,
+  });
+  const margin = form.price && form.costPrice ? (((form.price - form.costPrice) / form.price) * 100).toFixed(1) : null;
+  return (
+    <Modal title={product.id ? "Edit product" : "Add product"} onClose={onClose}>
+      <div className="modal-form">
+        <input className="input" placeholder="Product name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
+        <input className="input" placeholder="Category" value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value })} />
+        <div className="form-row">
+          <input className="input" type="number" placeholder="Selling price" value={form.price} onChange={(e) => setForm({ ...form, price: Number(e.target.value) })} />
+          <input className="input" type="number" placeholder="Buying/cost price" value={form.costPrice} onChange={(e) => setForm({ ...form, costPrice: Number(e.target.value) })} />
+        </div>
+        {margin !== null && <div style={{ fontSize: 12, color: margin >= 0 ? "#4B6650" : "#A6432B" }}>Margin: {margin}%</div>}
+        <select className="input" value={form.unit} onChange={(e) => setForm({ ...form, unit: e.target.value })}>
+          <option value="kg">kg</option><option value="liter">liter</option><option value="pcs">pcs</option>
+        </select>
+        <div className="form-row">
+          <input className="input" type="number" placeholder="Stock" value={form.stock} onChange={(e) => setForm({ ...form, stock: Number(e.target.value) })} />
+          <input className="input" type="number" placeholder="Low stock alert at" value={form.lowAt} onChange={(e) => setForm({ ...form, lowAt: Number(e.target.value) })} />
+        </div>
+        <button className="btn-primary" onClick={() => form.name && onSave(form)}>Save product</button>
+      </div>
+    </Modal>
+  );
+}
+
+function CustomerModal({ customer, onSave, onClose }) {
+  const [form, setForm] = useState({ id: customer.id || null, name: customer.name || "", phone: customer.phone || "", address: customer.address || "", due: customer.due || 0 });
+  return (
+    <Modal title={customer.id ? "Edit customer" : "Add customer"} onClose={onClose}>
+      <div className="modal-form">
+        <input className="input" placeholder="Name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
+        <input className="input" placeholder="Phone" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} />
+        <input className="input" placeholder="Address" value={form.address} onChange={(e) => setForm({ ...form, address: e.target.value })} />
+        <button className="btn-primary" onClick={() => form.name && onSave(form)}>Save customer</button>
+      </div>
+    </Modal>
+  );
+}
+
+function PaymentModal({ customer, onSave, onClose }) {
+  const [amount, setAmount] = useState("");
+  return (
+    <Modal title={`Record payment — ${customer?.name}`} onClose={onClose}>
+      <div className="modal-form">
+        <div style={{ fontSize: 14, color: "#5B7290" }}>Current due: {CUR}{fmt(customer?.due || 0)}</div>
+        <input className="input" type="number" placeholder="Amount received" value={amount} onChange={(e) => setAmount(e.target.value)} />
+        <button className="btn-primary" style={{ background: "#4B6650" }} onClick={() => amount && onSave(Number(amount))}>Confirm payment</button>
+      </div>
+    </Modal>
+  );
+}
+
+function ExpenseModal({ onSave, onClose }) {
+  const [form, setForm] = useState({ date: todayStr(), category: EXPENSE_CATEGORIES[0], amount: "", note: "" });
+  return (
+    <Modal title="Add expense" onClose={onClose}>
+      <div className="modal-form">
+        <input className="input" type="date" value={form.date} onChange={(e) => setForm({ ...form, date: e.target.value })} />
+        <select className="input" value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value })}>
+          {EXPENSE_CATEGORIES.map((c) => <option key={c} value={c}>{c}</option>)}
+        </select>
+        <input className="input" type="number" placeholder="Amount" value={form.amount} onChange={(e) => setForm({ ...form, amount: e.target.value })} />
+        <input className="input" placeholder="Note (optional, e.g. Facebook Eid campaign)" value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} />
+        <button className="btn-primary" onClick={() => form.amount && onSave(form)}>Save expense</button>
+      </div>
+    </Modal>
+  );
+}
+
+function App() {
+  const [tab, setTab] = useState("home");
+  const initial = useMemo(loadStore, []);
+  const [products, setProducts] = useState(initial.products);
+  const [sales, setSales] = useState(initial.sales);
+  const [customers, setCustomers] = useState(initial.customers);
+  const [expenses, setExpenses] = useState(initial.expenses || []);
+  const [cart, setCart] = useState([]);
+  const [selectedCustomerId, setSelectedCustomerId] = useState("");
+  const [paymentMode, setPaymentMode] = useState("full");
+  const [discountType, setDiscountType] = useState("none"); // none | percent | amount
+  const [discountInput, setDiscountInput] = useState("");
+  const [search, setSearch] = useState("");
+  const [category, setCategory] = useState("All");
+  const [receiptSale, setReceiptSale] = useState(null);
+  const [productModal, setProductModal] = useState(null);
+  const [customerModal, setCustomerModal] = useState(null);
+  const [payModal, setPayModal] = useState(null);
+  const [expenseModal, setExpenseModal] = useState(null);
+
+  const [syncId, setSyncId] = useState(() => { try { return localStorage.getItem(SYNC_ID_KEY) || ""; } catch (e) { return ""; } });
+  const [syncStatus, setSyncStatus] = useState("idle"); // idle | syncing | ok | error
+  const [syncMessage, setSyncMessage] = useState("");
+  const [lastSyncedAt, setLastSyncedAt] = useState(null);
+  const [linkCodeInput, setLinkCodeInput] = useState("");
+  const [manualPaste, setManualPaste] = useState("");
+  const [copyFeedback, setCopyFeedback] = useState("");
+  const [readyForPush, setReadyForPush] = useState(false);
+
+  // On mount: if a sync code is already saved, pull the latest remote data.
+  useEffect(() => {
+    if (!syncId) { setReadyForPush(true); return; }
+    setSyncStatus("syncing"); setSyncMessage("Connecting to synced data...");
+    jsonblobGet(syncId).then((remote) => {
+      if (remote && remote.products) {
+        setProducts(remote.products); setSales(remote.sales || []); setCustomers(remote.customers || []); setExpenses(remote.expenses || []);
+      }
+      setSyncStatus("ok"); setSyncMessage("Synced"); setLastSyncedAt(new Date());
+    }).catch(() => {
+      setSyncStatus("error"); setSyncMessage("Couldn't reach sync service — using data saved on this device.");
+    }).finally(() => setReadyForPush(true));
+  }, []);
+
+  useEffect(() => { saveStore({ products, sales, customers, expenses }); }, [products, sales, customers, expenses]);
+
+  // Push to remote whenever data changes, after initial load/pull is done.
+  useEffect(() => {
+    if (!readyForPush || !syncId) return;
+    const t = setTimeout(() => {
+      setSyncStatus("syncing");
+      jsonblobPut(syncId, { products, sales, customers, expenses })
+        .then(() => { setSyncStatus("ok"); setSyncMessage("Synced"); setLastSyncedAt(new Date()); })
+        .catch(() => { setSyncStatus("error"); setSyncMessage("Sync failed — will retry on next change."); });
+    }, 1200);
+    return () => clearTimeout(t);
+  }, [products, sales, customers, expenses, readyForPush, syncId]);
+
+  async function createSyncCode() {
+    setSyncStatus("syncing"); setSyncMessage("Creating sync code...");
+    try {
+      const id = await jsonblobCreate({ products, sales, customers, expenses });
+      localStorage.setItem(SYNC_ID_KEY, id);
+      setSyncId(id); setSyncStatus("ok"); setSyncMessage("Sync code created"); setLastSyncedAt(new Date());
+    } catch (e) {
+      setSyncStatus("error"); setSyncMessage("Couldn't create a sync code. Check your internet connection and try again.");
+    }
+  }
+  async function linkSyncCode(code) {
+    const id = code.trim();
+    if (!id) return;
+    setSyncStatus("syncing"); setSyncMessage("Linking to that code...");
+    try {
+      const remote = await jsonblobGet(id);
+      setProducts(remote.products || []); setSales(remote.sales || []); setCustomers(remote.customers || []); setExpenses(remote.expenses || []);
+      localStorage.setItem(SYNC_ID_KEY, id);
+      setSyncId(id); setSyncStatus("ok"); setSyncMessage("Linked and synced"); setLastSyncedAt(new Date());
+    } catch (e) {
+      setSyncStatus("error"); setSyncMessage("That code didn't work. Double check it and try again.");
+    }
+  }
+  function unlinkSync() {
+    try { localStorage.removeItem(SYNC_ID_KEY); } catch (e) {}
+    setSyncId(""); setSyncStatus("idle"); setSyncMessage("");
+  }
+  function copyManualBackup() {
+    const code = btoa(unescape(encodeURIComponent(JSON.stringify({ products, sales, customers, expenses }))));
+    navigator.clipboard.writeText(code).then(() => {
+      setCopyFeedback("Copied! Send this to your other device (e.g. via Messenger) and paste it there.");
+      setTimeout(() => setCopyFeedback(""), 4000);
+    }).catch(() => setCopyFeedback("Couldn't copy automatically — select and copy the code manually."));
+  }
+  function importManualBackup() {
+    try {
+      const data = JSON.parse(decodeURIComponent(escape(atob(manualPaste.trim()))));
+      setProducts(data.products || []); setSales(data.sales || []); setCustomers(data.customers || []); setExpenses(data.expenses || []);
+      setManualPaste(""); setCopyFeedback("Data imported successfully.");
+      setTimeout(() => setCopyFeedback(""), 4000);
+    } catch (e) {
+      setCopyFeedback("That code looks invalid. Make sure you pasted the whole thing.");
+    }
+  }
+
+  const categories = useMemo(() => ["All", ...Array.from(new Set(products.map((p) => p.category)))], [products]);
+  const filteredProducts = useMemo(() => products.filter((p) => {
+    const matchesSearch = p.name.toLowerCase().includes(search.toLowerCase());
+    const matchesCat = category === "All" || p.category === category;
+    return matchesSearch && matchesCat;
+  }), [products, search, category]);
+
+  const cartTotal = useMemo(() => cart.reduce((sum, item) => {
+    const p = products.find((x) => x.id === item.productId);
+    return sum + (p ? p.price * item.qty : 0);
+  }, 0), [cart, products]);
+
+  const discountAmount = useMemo(() => {
+    const v = Number(discountInput) || 0;
+    if (v <= 0) return 0;
+    const raw = discountType === "percent" ? (cartTotal * v) / 100 : v;
+    return Math.min(Math.max(raw, 0), cartTotal);
+  }, [discountType, discountInput, cartTotal]);
+
+  const finalTotal = Math.max(0, cartTotal - discountAmount);
+
+  function addToCart(productId) {
+    setCart((c) => {
+      const existing = c.find((i) => i.productId === productId);
+      if (existing) return c.map((i) => (i.productId === productId ? { ...i, qty: i.qty + 1 } : i));
+      return [...c, { productId, qty: 1 }];
+    });
+  }
+  function updateQty(productId, qty) {
+    if (qty <= 0) return removeFromCart(productId);
+    setCart((c) => c.map((i) => (i.productId === productId ? { ...i, qty } : i)));
+  }
+  function removeFromCart(productId) { setCart((c) => c.filter((i) => i.productId !== productId)); }
+
+  function completeSale() {
+    if (cart.length === 0) return;
+    const paid = paymentMode === "full" ? finalTotal : 0;
+    const cust = customers.find((c) => c.id === selectedCustomerId);
+    const sale = {
+      id: uid(), invoiceNo: `INV-${String(sales.length + 1).padStart(4, "0")}`, date: new Date().toISOString(),
+      items: cart.map((i) => {
+        const p = products.find((x) => x.id === i.productId);
+        return { productId: i.productId, name: p.name, qty: i.qty, price: p.price, costPrice: p.costPrice || 0 };
+      }),
+      subtotal: cartTotal, discountType, discountValue: Number(discountInput) || 0, discountAmount,
+      total: finalTotal, paid, due: finalTotal - paid, customerId: selectedCustomerId || null,
+      customerName: cust?.name || "", customerPhone: cust?.phone || "", customerAddress: cust?.address || "",
+    };
+    setProducts((ps) => ps.map((p) => {
+      const item = cart.find((i) => i.productId === p.id);
+      return item ? { ...p, stock: Math.max(0, p.stock - item.qty) } : p;
+    }));
+    if (selectedCustomerId && sale.due > 0) {
+      setCustomers((cs) => cs.map((c) => (c.id === selectedCustomerId ? { ...c, due: (c.due || 0) + sale.due } : c)));
+    }
+    setSales((s) => [...s, sale]);
+    setReceiptSale(sale);
+    setCart([]); setSelectedCustomerId(""); setPaymentMode("full"); setDiscountType("none"); setDiscountInput("");
+  }
+
+  function saveProduct(p) {
+    if (p.id) setProducts((ps) => ps.map((x) => (x.id === p.id ? p : x)));
+    else setProducts((ps) => [...ps, { ...p, id: uid() }]);
+    setProductModal(null);
+  }
+  function deleteProduct(id) { setProducts((ps) => ps.filter((p) => p.id !== id)); }
+  function saveCustomer(c) {
+    const fromSale = c.__fromSale;
+    const clean = { ...c }; delete clean.__fromSale;
+    if (clean.id) {
+      setCustomers((cs) => cs.map((x) => (x.id === clean.id ? clean : x)));
+    } else {
+      const newC = { ...clean, id: uid(), due: 0 };
+      setCustomers((cs) => [...cs, newC]);
+      if (fromSale) setSelectedCustomerId(newC.id);
+    }
+    setCustomerModal(null);
+  }
+  function recordPayment(customerId, amount) {
+    setCustomers((cs) => cs.map((c) => (c.id === customerId ? { ...c, due: Math.max(0, (c.due || 0) - amount) } : c)));
+    setPayModal(null);
+  }
+  function addExpense(exp) {
+    setExpenses((es) => [...es, { ...exp, id: uid() }]);
+  }
+  function deleteExpense(id) {
+    setExpenses((es) => es.filter((e) => e.id !== id));
+  }
+
+  const reportData = useMemo(() => {
+    const byDay = {};
+    sales.forEach((s) => { const day = s.date.slice(0, 10); byDay[day] = (byDay[day] || 0) + s.total; });
+    const days = Object.keys(byDay).sort().slice(-14);
+    const chart = days.map((d) => ({ day: d.slice(5), revenue: Math.round(byDay[d]) }));
+    const byProduct = {};
+    sales.forEach((s) => s.items.forEach((it) => { byProduct[it.name] = (byProduct[it.name] || 0) + it.qty * it.price; }));
+    const topProducts = Object.entries(byProduct).sort((a, b) => b[1] - a[1]).slice(0, 5);
+    const totalRevenue = sales.reduce((sum, s) => sum + s.total, 0);
+    const totalCOGS = sales.reduce((sum, s) => sum + s.items.reduce((isum, it) => isum + (it.costPrice || 0) * it.qty, 0), 0);
+    const totalDue = customers.reduce((sum, c) => sum + (c.due || 0), 0);
+    const todaySales = sales.filter((s) => s.date.slice(0, 10) === todayStr());
+    const todayRevenue = todaySales.reduce((sum, s) => sum + s.total, 0);
+
+    // Monthly revenue vs cost breakdown (last 6 months)
+    const monthKey = (iso) => iso.slice(0, 7); // YYYY-MM
+    const monthLabel = (key) => {
+      const [y, m] = key.split("-");
+      return new Date(Number(y), Number(m) - 1, 1).toLocaleString("en-GB", { month: "short", year: "numeric" });
+    };
+    const revenueByMonth = {};
+    const cogsByMonth = {};
+    sales.forEach((s) => {
+      const k = monthKey(s.date);
+      revenueByMonth[k] = (revenueByMonth[k] || 0) + s.total;
+      cogsByMonth[k] = (cogsByMonth[k] || 0) + s.items.reduce((isum, it) => isum + (it.costPrice || 0) * it.qty, 0);
+    });
+    const expenseByMonth = {}; // { month: { category: total } }
+    expenses.forEach((e) => {
+      const k = monthKey(e.date);
+      if (!expenseByMonth[k]) expenseByMonth[k] = {};
+      expenseByMonth[k][e.category] = (expenseByMonth[k][e.category] || 0) + Number(e.amount);
+    });
+    const allMonths = Array.from(new Set([...Object.keys(revenueByMonth), ...Object.keys(expenseByMonth)])).sort().slice(-6);
+    const monthly = allMonths.map((k) => {
+      const cats = expenseByMonth[k] || {};
+      const totalCost = Object.values(cats).reduce((a, b) => a + b, 0);
+      const revenue = revenueByMonth[k] || 0;
+      const cogs = cogsByMonth[k] || 0;
+      const grossProfit = revenue - cogs;
+      const netProfit = grossProfit - totalCost;
+      return { key: k, label: monthLabel(k), revenue, cogs, totalCost, categories: cats, grossProfit, netProfit };
+    });
+    const totalExpenses = expenses.reduce((sum, e) => sum + Number(e.amount), 0);
+    const thisMonthKey = todayStr().slice(0, 7);
+    const thisMonthExpenses = expenses.filter((e) => e.date.slice(0, 7) === thisMonthKey).reduce((s, e) => s + Number(e.amount), 0);
+
+    return { chart, topProducts, totalRevenue, totalCOGS, totalDue, todayRevenue, saleCount: sales.length, monthly, totalExpenses, thisMonthExpenses };
+  }, [sales, customers, expenses]);
+
+  const lowStock = products.filter((p) => p.stock <= (p.lowAt || 0));
+
+  return (
+    <div className="app">
+      <div className="mobile-topbar">
+        <button className="logo-btn" onClick={() => window.location.reload()} title="Reload">
+          <img src={LOGO_DATA_URI} alt="স্বাস্থ্য সাথী" className="logo-img" />
+        </button>
+        <div className="font-serif mobile-topbar-title">স্বাস্থ্য সাথী</div>
+      </div>
+      <div className="sidebar">
+        <div className="sidebar-header">
+          <button className="logo-btn" onClick={() => window.location.reload()} title="Reload">
+            <img src={LOGO_DATA_URI} alt="স্বাস্থ্য সাথী" className="logo-img" />
+          </button>
+          <div className="font-mono sidebar-sub" style={{ marginTop: 8 }}>POS Register</div>
+        </div>
+        <nav className="nav">
+          {[
+            { id: "home", label: "Home", Icon: HomeIcon },
+            { id: "sales", label: "Sales", Icon: CartIcon },
+            { id: "inventory", label: "Inventory", Icon: PackageIcon },
+            { id: "customers", label: "Customers", Icon: UsersIcon },
+            { id: "reports", label: "Reports", Icon: ChartIcon },
+            { id: "sync", label: "Sync", Icon: SyncIcon },
+          ].map((t) => (
+            <button key={t.id} className={`nav-btn ${tab === t.id ? "active" : ""}`} onClick={() => setTab(t.id)}>
+              <t.Icon size={16} /><span>{t.label}</span>
+            </button>
+          ))}
+        </nav>
+        {lowStock.length > 0 && (
+          <div className="lowstock-box">
+            <div className="lowstock-title"><AlertIcon size={13} /> Low stock</div>
+            {lowStock.slice(0, 3).map((p) => <div key={p.id} className="font-mono lowstock-item">{p.name}: {p.stock} {p.unit}</div>)}
+          </div>
+        )}
+      </div>
+
+      <div className="main">
+        {tab === "home" && (
+          <div className="content">
+            <div className="font-serif page-title" style={{ marginBottom: 4 }}>স্বাস্থ্য সাথী</div>
+            <div style={{ fontSize: 13, color: "#5B7290", marginBottom: 20 }}>
+              {new Date().toLocaleDateString("en-GB", { weekday: "long", day: "2-digit", month: "long", year: "numeric" })}
+            </div>
+
+            <div className="stat-grid" style={{ marginBottom: 24 }}>
+              {[
+                { label: "Today's revenue", value: `${CUR}${fmt(reportData.todayRevenue)}`, I: TrendIcon, color: "#4B6650" },
+                { label: "Total sales", value: reportData.saleCount, I: CartIcon, color: "#16233F" },
+                { label: "Outstanding due", value: `${CUR}${fmt(reportData.totalDue)}`, I: ReceiptIcon, color: "#A6432B" },
+                { label: "Low stock items", value: lowStock.length, I: AlertIcon, color: lowStock.length > 0 ? "#A6432B" : "#4B6650" },
+              ].map((s) => (
+                <div key={s.label} className="stat-card">
+                  <div className="stat-icon" style={{ background: `${s.color}1A` }}><s.I size={16} style={{ color: s.color }} /></div>
+                  <div className="font-mono stat-value">{s.value}</div>
+                  <div className="stat-label">{s.label}</div>
+                </div>
+              ))}
+            </div>
+            <div className="chart-title" style={{ marginBottom: 12 }}>Quick actions</div>
+            <div className="product-grid" style={{ marginBottom: 24 }}>
+              <button className="product-card" style={{ textAlign: "center" }} onClick={() => setTab("sales")}>
+                <CartIcon size={20} style={{ color: "#2E6FDB" }} />
+                <div className="product-name" style={{ marginTop: 8 }}>New Sale</div>
+              </button>
+              <button className="product-card" style={{ textAlign: "center" }} onClick={() => setProductModal({})}>
+                <PackageIcon size={20} style={{ color: "#2E6FDB" }} />
+                <div className="product-name" style={{ marginTop: 8 }}>Add Product</div>
+              </button>
+              <button className="product-card" style={{ textAlign: "center" }} onClick={() => setCustomerModal({})}>
+                <UsersIcon size={20} style={{ color: "#2E6FDB" }} />
+                <div className="product-name" style={{ marginTop: 8 }}>Add Customer</div>
+              </button>
+              <button className="product-card" style={{ textAlign: "center" }} onClick={() => setExpenseModal({})}>
+                <ReceiptIcon size={20} style={{ color: "#2E6FDB" }} />
+                <div className="product-name" style={{ marginTop: 8 }}>Add Expense</div>
+              </button>
+              <button className="product-card" style={{ textAlign: "center" }} onClick={() => setTab("reports")}>
+                <ChartIcon size={20} style={{ color: "#2E6FDB" }} />
+                <div className="product-name" style={{ marginTop: 8 }}>View Reports</div>
+              </button>
+              <button className="product-card" style={{ textAlign: "center" }} onClick={() => setTab("inventory")}>
+                <EditIcon size={20} style={{ color: "#2E6FDB" }} />
+                <div className="product-name" style={{ marginTop: 8 }}>Manage Stock</div>
+              </button>
+            </div>
+
+            {lowStock.length > 0 && (
+              <div className="card" style={{ padding: 16, marginBottom: 24, borderColor: "#A6432B" }}>
+                <div className="chart-title" style={{ color: "#A6432B" }}>Low stock — needs restocking</div>
+                {lowStock.map((p) => (
+                  <div key={p.id} className="top-product-row"><span>{p.name}</span><span className="font-mono" style={{ color: "#A6432B" }}>{p.stock} {p.unit} left</span></div>
+                ))}
+              </div>
+            )}
+
+            <div className="card" style={{ padding: 16 }}>
+              <div className="chart-title">Recent sales</div>
+              {[...sales].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5).map((s) => (
+                <div key={s.id} className="top-product-row">
+                  <span>{s.invoiceNo || "—"} · {s.customerName || "Walk-in"}</span>
+                  <span className="font-mono" style={{ color: s.due > 0 ? "#A6432B" : "#4B6650" }}>{CUR}{fmt(s.total)}</span>
+                </div>
+              ))}
+              {sales.length === 0 && <div style={{ textAlign: "center", color: "#5B7290", padding: 16 }}>No sales yet — tap "New Sale" to get started.</div>}
+            </div>
+          </div>
+        )}
+
+        {tab === "sales" && (
+          <div className="content sales-grid">
+            <div>
+              <div className="page-head">
+                <div className="font-serif page-title">New Sale</div>
+              </div>
+              <div style={{ fontSize: 13, color: "#5B7290", marginTop: -8, marginBottom: 12 }}>Tap a product below to add it to the sale ticket on the right.</div>
+              <div className="search-row">
+                <div className="search-wrap">
+                  <SearchIcon size={16} />
+                  <input className="input" placeholder="Search products..." value={search} onChange={(e) => setSearch(e.target.value)} />
+                </div>
+                <select className="input" style={{ width: 140 }} value={category} onChange={(e) => setCategory(e.target.value)}>
+                  {categories.map((c) => <option key={c} value={c}>{c}</option>)}
+                </select>
+              </div>
+              <div className="product-grid">
+                {filteredProducts.map((p) => (
+                  <button key={p.id} className="product-card" disabled={p.stock <= 0} onClick={() => addToCart(p.id)}>
+                    <div className="product-cat">{p.category}</div>
+                    <div className="product-name">{p.name}</div>
+                    <div className="font-mono product-price">{CUR}{fmt(p.price)} / {p.unit}</div>
+                    <div className={`font-mono product-stock ${p.stock <= (p.lowAt || 0) ? "low" : ""}`}>Stock: {p.stock} {p.unit}</div>
+                  </button>
+                ))}
+                {filteredProducts.length === 0 && <div style={{ gridColumn: "1/-1", textAlign: "center", padding: 40, color: "#5B7290" }}>No products found.</div>}
+              </div>
+            </div>
+
+            <div>
+              <Ticket cart={cart} products={products} subtotal={cartTotal} discountAmount={discountAmount} total={finalTotal} paidAmount={paymentMode === "full" ? finalTotal : 0}
+                customerName={customers.find((c) => c.id === selectedCustomerId)?.name} onQty={updateQty} onRemove={removeFromCart} />
+              <div className="sale-controls">
+                <div className="form-row">
+                  <select className="input" style={{ maxWidth: 110 }} value={discountType} onChange={(e) => { setDiscountType(e.target.value); if (e.target.value === "none") setDiscountInput(""); }}>
+                    <option value="none">No discount</option>
+                    <option value="percent">Discount %</option>
+                    <option value="amount">Discount {CUR}</option>
+                  </select>
+                  {discountType !== "none" && (
+                    <input className="input" type="number" min="0" placeholder={discountType === "percent" ? "e.g. 10" : "e.g. 50"} value={discountInput} onChange={(e) => setDiscountInput(e.target.value)} />
+                  )}
+                </div>
+                <select className="input" value={selectedCustomerId} onChange={(e) => {
+                  if (e.target.value === "__new__") { setCustomerModal({ __fromSale: true }); return; }
+                  setSelectedCustomerId(e.target.value);
+                }}>
+                  <option value="">Walk-in customer</option>
+                  {customers.map((c) => <option key={c.id} value={c.id}>{c.name}{c.phone ? ` — ${c.phone}` : ""}</option>)}
+                  <option value="__new__">+ Add new customer...</option>
+                </select>
+                <div className="pay-row">
+                  <button className={`pay-btn ${paymentMode === "full" ? "active-full" : ""}`} onClick={() => setPaymentMode("full")}>Paid in full</button>
+                  <button className={`pay-btn ${paymentMode === "due" ? "active-due" : ""}`} disabled={!selectedCustomerId} onClick={() => setPaymentMode("due")}>On credit (due)</button>
+                </div>
+                <button className="complete-btn" disabled={cart.length === 0} onClick={completeSale}>
+                  <CheckIcon size={16} /> Complete Sale · {CUR}{fmt(finalTotal)}
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {tab === "inventory" && (
+          <div className="content">
+            <div className="page-head"><div className="font-serif page-title">Inventory</div>
+              <button className="btn-primary" style={{ display: "flex", alignItems: "center", gap: 8 }} onClick={() => setProductModal({})}><PlusIcon size={16} /> Add product</button>
+            </div>
+            <div className="card" style={{ overflow: "hidden" }}>
+              <table>
+                <thead><tr><th>Product</th><th>Category</th><th>Sell Price</th><th>Cost Price</th><th>Margin</th><th>Stock</th><th></th></tr></thead>
+                <tbody>
+                  {products.map((p) => {
+                    const margin = p.costPrice ? (((p.price - p.costPrice) / p.price) * 100).toFixed(1) : null;
+                    return (
+                      <tr key={p.id}>
+                        <td>{p.name}</td><td style={{ color: "#5B7290" }}>{p.category}</td>
+                        <td className="font-mono">{CUR}{fmt(p.price)}/{p.unit}</td>
+                        <td className="font-mono" style={{ color: "#5B7290" }}>{p.costPrice ? `${CUR}${fmt(p.costPrice)}` : "—"}</td>
+                        <td className={`font-mono ${margin !== null ? (margin >= 0 ? "due-green" : "due-red") : ""}`}>{margin !== null ? `${margin}%` : "—"}</td>
+                        <td className={`font-mono ${p.stock <= (p.lowAt || 0) ? "due-red" : ""}`}>{p.stock} {p.unit}</td>
+                        <td style={{ textAlign: "right" }}>
+                          <button className="icon-btn" style={{ marginRight: 12 }} onClick={() => setProductModal(p)}><EditIcon size={14} /></button>
+                          <button className="icon-btn danger" onClick={() => deleteProduct(p.id)}><TrashIcon size={14} /></button>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+
+        {tab === "customers" && (
+          <div className="content">
+            <div className="page-head"><div className="font-serif page-title">Customers</div>
+              <button className="btn-primary" style={{ display: "flex", alignItems: "center", gap: 8 }} onClick={() => setCustomerModal({})}><PlusIcon size={16} /> Add customer</button>
+            </div>
+            <div className="card" style={{ overflow: "hidden" }}>
+              <table>
+                <thead><tr><th>Name</th><th>Phone</th><th>Address</th><th>Due</th><th></th></tr></thead>
+                <tbody>
+                  {customers.map((c) => (
+                    <tr key={c.id}>
+                      <td>{c.name}</td><td className="font-mono" style={{ color: "#5B7290" }}>{c.phone}</td>
+                      <td style={{ color: "#5B7290", maxWidth: 180 }}>{c.address}</td>
+                      <td className={`font-mono ${c.due > 0 ? "due-red" : "due-green"}`}>{CUR}{fmt(c.due || 0)}</td>
+                      <td style={{ textAlign: "right" }}>
+                        {c.due > 0 && <button className="link-btn" onClick={() => setPayModal(c.id)}>Record payment</button>}
+                        <button className="icon-btn" onClick={() => setCustomerModal(c)}><EditIcon size={14} /></button>
+                      </td>
+                    </tr>
+                  ))}
+                  {customers.length === 0 && <tr><td colSpan="5" style={{ textAlign: "center", padding: 32, color: "#5B7290" }}>No customers yet.</td></tr>}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+
+        {tab === "reports" && (
+          <div className="content">
+            <div className="font-serif page-title" style={{ marginBottom: 16 }}>Reports</div>
+            <div className="stat-grid">
+              {[
+                { label: "Today's revenue", value: `${CUR}${fmt(reportData.todayRevenue)}`, I: TrendIcon, color: "#4B6650" },
+                { label: "Total revenue", value: `${CUR}${fmt(reportData.totalRevenue)}`, I: WalletIcon, color: "#2E6FDB" },
+                { label: "Gross profit (after cost of goods)", value: `${CUR}${fmt(reportData.totalRevenue - reportData.totalCOGS)}`, I: TrendIcon, color: "#4B6650" },
+                { label: "This month's expenses", value: `${CUR}${fmt(reportData.thisMonthExpenses)}`, I: ReceiptIcon, color: "#A6432B" },
+                { label: "Outstanding due", value: `${CUR}${fmt(reportData.totalDue)}`, I: ReceiptIcon, color: "#A6432B" },
+              ].map((s) => (
+                <div key={s.label} className="stat-card">
+                  <div className="stat-icon" style={{ background: `${s.color}1A` }}><s.I size={16} style={{ color: s.color }} /></div>
+                  <div className="font-mono stat-value">{s.value}</div>
+                  <div className="stat-label">{s.label}</div>
+                </div>
+              ))}
+            </div>
+            <div className="chart-box">
+              <div className="chart-title">Revenue — last 14 days</div>
+              <BarChart data={reportData.chart} />
+            </div>
+
+            <div className="card" style={{ padding: 16, marginBottom: 24, overflowX: "auto" }}>
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
+                <div className="chart-title" style={{ marginBottom: 0 }}>Monthly report — revenue, cost of goods &amp; expenses</div>
+                <button className="btn-secondary" style={{ display: "flex", alignItems: "center", gap: 6 }} onClick={() => setExpenseModal({})}>
+                  <PlusIcon size={13} /> Add expense
+                </button>
+              </div>
+              <table>
+                <thead><tr><th>Month</th><th>Revenue</th><th>Cost of Goods</th><th>Gross Profit</th><th>Ad Cost</th><th>Other Costs</th><th>Net Profit</th></tr></thead>
+                <tbody>
+                  {reportData.monthly.map((m) => {
+                    const adCost = m.categories["Ad Cost"] || 0;
+                    const otherCost = m.totalCost - adCost;
+                    return (
+                      <tr key={m.key}>
+                        <td>{m.label}</td>
+                        <td className="font-mono">{CUR}{fmt(m.revenue)}</td>
+                        <td className="font-mono" style={{ color: "#5B7290" }}>{CUR}{fmt(m.cogs)}</td>
+                        <td className="font-mono">{CUR}{fmt(m.grossProfit)}</td>
+                        <td className="font-mono" style={{ color: "#A6432B" }}>{CUR}{fmt(adCost)}</td>
+                        <td className="font-mono" style={{ color: "#A6432B" }}>{CUR}{fmt(otherCost)}</td>
+                        <td className={`font-mono ${m.netProfit >= 0 ? "due-green" : "due-red"}`}>{CUR}{fmt(m.netProfit)}</td>
+                      </tr>
+                    );
+                  })}
+                  {reportData.monthly.length === 0 && (
+                    <tr><td colSpan="7" style={{ textAlign: "center", padding: 24, color: "#5B7290" }}>No sales or costs recorded yet.</td></tr>
+                  )}
+                </tbody>
+              </table>
+              <div style={{ fontSize: 12, color: "#5B7290", marginTop: 10 }}>
+                Gross profit = Revenue − Cost of goods sold (based on each product's buying price). Net profit = Gross profit − Ad cost − Other costs.
+              </div>
+            </div>
+
+            <div className="card" style={{ padding: 16, marginBottom: 24, overflowX: "auto" }}>
+              <div className="chart-title">Recent sales</div>
+              <table>
+                <thead><tr><th>Invoice</th><th>Date</th><th>Customer</th><th>Total</th><th>Status</th></tr></thead>
+                <tbody>
+                  {[...sales].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10).map((s) => (
+                    <tr key={s.id}>
+                      <td className="font-mono">{s.invoiceNo || "—"}</td>
+                      <td className="font-mono" style={{ color: "#5B7290" }}>{s.date.slice(0, 10)}</td>
+                      <td>{s.customerName || "Walk-in"}</td>
+                      <td className="font-mono">{CUR}{fmt(s.total)}</td>
+                      <td className={`font-mono ${s.due > 0 ? "due-red" : "due-green"}`}>{s.due > 0 ? "DUE" : "PAID"}</td>
+                    </tr>
+                  ))}
+                  {sales.length === 0 && (
+                    <tr><td colSpan="5" style={{ textAlign: "center", padding: 24, color: "#5B7290" }}>No sales recorded yet.</td></tr>
+                  )}
+                </tbody>
+              </table>
+            </div>
+
+            <div className="card" style={{ padding: 16, marginBottom: 24 }}>
+              <div className="chart-title">Recent expenses</div>
+              <table>
+                <thead><tr><th>Date</th><th>Category</th><th>Note</th><th>Amount</th><th></th></tr></thead>
+                <tbody>
+                  {[...expenses].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10).map((e) => (
+                    <tr key={e.id}>
+                      <td className="font-mono" style={{ color: "#5B7290" }}>{e.date}</td>
+                      <td>{e.category}</td>
+                      <td style={{ color: "#5B7290" }}>{e.note}</td>
+                      <td className="font-mono" style={{ color: "#A6432B" }}>{CUR}{fmt(e.amount)}</td>
+                      <td style={{ textAlign: "right" }}><button className="icon-btn danger" onClick={() => deleteExpense(e.id)}><TrashIcon size={14} /></button></td>
+                    </tr>
+                  ))}
+                  {expenses.length === 0 && (
+                    <tr><td colSpan="5" style={{ textAlign: "center", padding: 24, color: "#5B7290" }}>No expenses added yet — track ad spend, packaging, transport, etc. here.</td></tr>
+                  )}
+                </tbody>
+              </table>
+            </div>
+
+            <div className="card" style={{ padding: 16 }}>
+              <div className="chart-title">Top products</div>
+              {reportData.topProducts.map(([name, revenue]) => (
+                <div key={name} className="top-product-row"><span>{name}</span><span className="font-mono" style={{ color: "#2E6FDB" }}>{CUR}{fmt(revenue)}</span></div>
+              ))}
+              {reportData.topProducts.length === 0 && <div style={{ textAlign: "center", color: "#5B7290", padding: 16 }}>No sales yet.</div>}
+            </div>
+          </div>
+        )}
+        {tab === "sync" && (
+          <div className="content" style={{ maxWidth: 560 }}>
+            <div className="font-serif page-title" style={{ marginBottom: 16 }}>Sync across devices</div>
+
+            <div className="card sync-section" style={{ padding: 16 }}>
+              <div className="sync-section-title">Auto-sync (needs internet)</div>
+              <div className="sync-section-desc">
+                Create a code on this device, then enter that same code on your other device (phone or PC) to keep both showing the same sales, stock, and customer data.
+              </div>
+              {syncId ? (
+                <div>
+                  <div style={{ fontSize: 13, marginBottom: 8 }}>
+                    <span className={`status-dot ${syncStatus === "ok" ? "ok" : syncStatus === "error" ? "err" : "idle"}`}></span>
+                    {syncStatus === "syncing" ? "Syncing..." : syncMessage || "Connected"}
+                    {lastSyncedAt && syncStatus === "ok" && <span style={{ color: "#5B7290" }}> · last synced {lastSyncedAt.toLocaleTimeString()}</span>}
+                  </div>
+                  <div className="code-box">
+                    <div className="code-text font-mono">{syncId}</div>
+                    <button className="btn-secondary" onClick={() => { navigator.clipboard.writeText(syncId); setCopyFeedback("Code copied."); setTimeout(() => setCopyFeedback(""), 3000); }}>Copy code</button>
+                  </div>
+                  <button className="btn-secondary" style={{ marginTop: 10 }} onClick={unlinkSync}>Unlink this device</button>
+                </div>
+              ) : (
+                <div>
+                  <button className="btn-primary" onClick={createSyncCode} style={{ marginBottom: 12 }}>Create sync code for this device</button>
+                  <div style={{ fontSize: 13, color: "#5B7290", margin: "10px 0 6px" }}>Already have a code from another device?</div>
+                  <div className="code-box">
+                    <input className="input" placeholder="Paste sync code here" value={linkCodeInput} onChange={(e) => setLinkCodeInput(e.target.value)} />
+                    <button className="btn-secondary" onClick={() => linkSyncCode(linkCodeInput)}>Link</button>
+                  </div>
+                  {syncStatus !== "idle" && <div style={{ fontSize: 13, marginTop: 8, color: syncStatus === "error" ? "#A6432B" : "#4B6650" }}>{syncMessage}</div>}
+                </div>
+              )}
+            </div>
+
+            <div className="card sync-section" style={{ padding: 16 }}>
+              <div className="sync-section-title">Manual backup (always works, no internet dependency)</div>
+              <div className="sync-section-desc">
+                This copies all your data as a text code. Send it to your other device yourself (WhatsApp, Messenger, email) and paste it there — a reliable fallback if auto-sync is ever unavailable.
+              </div>
+              <button className="btn-secondary" onClick={copyManualBackup} style={{ marginBottom: 12, display: "flex", alignItems: "center", gap: 8 }}>
+                <CopyIcon size={14} /> Copy backup code
+              </button>
+              <textarea className="input" placeholder="Paste backup code here to restore data" value={manualPaste} onChange={(e) => setManualPaste(e.target.value)}></textarea>
+              <button className="btn-secondary" style={{ marginTop: 8 }} onClick={importManualBackup}>Import this code</button>
+              {copyFeedback && <div style={{ fontSize: 13, marginTop: 10, color: "#4B6650" }}>{copyFeedback}</div>}
+            </div>
+
+            <div className="card sync-section" style={{ padding: 16, borderColor: "#A6432B" }}>
+              <div className="sync-section-title" style={{ color: "#A6432B" }}>Reset all data</div>
+              <div className="sync-section-desc">
+                This permanently deletes all products, sales, customers, and expenses on this device and reloads the app with the default product list. Use this to clear test data. This cannot be undone — use "Copy backup code" above first if you want to keep a copy.
+              </div>
+              <button className="btn-secondary" style={{ borderColor: "#A6432B", color: "#A6432B" }} onClick={() => {
+                if (window.confirm("This will delete all products, sales, customers, and expenses on this device. This cannot be undone. Continue?")) {
+                  try { localStorage.removeItem(STORAGE_KEY); localStorage.removeItem(SYNC_ID_KEY); } catch (e) {}
+                  window.location.reload();
+                }
+              }}>Reset all data</button>
+            </div>
+          </div>
+        )}
+      </div>
+
+      {receiptSale && (
+        <div className="modal-overlay" onClick={() => setReceiptSale(null)}>
+          <div className="receipt-wrap" id="printable-receipt" onClick={(e) => e.stopPropagation()}>
+            <Ticket cart={receiptSale.items.map((i) => ({ productId: i.productId, qty: i.qty }))} products={products}
+              subtotal={receiptSale.subtotal ?? receiptSale.total} discountAmount={receiptSale.discountAmount || 0}
+              total={receiptSale.total} paidAmount={receiptSale.paid} invoiceNo={receiptSale.invoiceNo}
+              customerName={receiptSale.customerName} customerPhone={receiptSale.customerPhone} customerAddress={receiptSale.customerAddress}
+              onQty={() => {}} onRemove={() => {}} />
+            <div style={{ marginTop: 12, display: "flex", justifyContent: "center" }}>
+              <StampBadge status={receiptSale.due > 0 ? "DUE" : "PAID"} />
+            </div>
+            <div style={{ display: "flex", gap: 8, marginTop: 12 }}>
+              <button className="btn-secondary" style={{ flex: 1 }} onClick={() => window.print()}>Print receipt</button>
+              <button className="btn-primary" style={{ flex: 1, background: "#16233F" }} onClick={() => setReceiptSale(null)}>Close</button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {productModal && <ProductModal product={productModal} onSave={saveProduct} onClose={() => setProductModal(null)} />}
+      {customerModal && <CustomerModal customer={customerModal} onSave={saveCustomer} onClose={() => setCustomerModal(null)} />}
+      {payModal && <PaymentModal customer={customers.find((c) => c.id === payModal)} onSave={(amount) => recordPayment(payModal, amount)} onClose={() => setPayModal(null)} />}
+      {expenseModal && <ExpenseModal onSave={(exp) => { addExpense(exp); setExpenseModal(null); }} onClose={() => setExpenseModal(null)} />}
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>
